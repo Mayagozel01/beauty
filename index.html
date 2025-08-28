@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Cosmetogy - Beauty Salon & Spa</title>
+		<script src="https://cdn.tailwindcss.com"></script>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+		/>
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							cosmoPurple: "#8A2BE2",
+							cosmoPink: "#FF69B4",
+							cosmoOrange: "#FFA500",
+						},
+					},
+				},
+			};
+		</script>
+		<link rel="stylesheet" href="./index.css" />
+	</head>
+	<body class="bg-gray-50">
+		<!-- Navigation -->
+		<nav class="bg-white shadow-lg fixed w-full z-50">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="flex justify-between h-20 items-center">
+					<div class="flex items-center">
+						<div class="flex-shrink-0">
+							<span class="text-2xl font-bold text-cosmoPurple">Cosmetogy</span>
+						</div>
+						<div class="hidden md:block">
+							<div class="ml-10 flex items-baseline space-x-4">
+								<a
+									href="#home"
+									class="nav-link text-gray-900 hover:text-cosmoPink px-3 py-2 rounded-md text-sm font-medium"
+									>Home</a
+								>
+								<a
+									href="#services"
+									class="nav-link text-gray-900 hover:text-cosmoPink px-3 py-2 rounded-md text-sm font-medium"
+									>Services</a
+								>
+								<a
+									href="#about"
+									class="nav-link text-gray-900 hover:text-cosmoPink px-3 py-2 rounded-md text-sm font-medium"
+									>About</a
+								>
+								<a
+									href="#testimonials"
+									class="nav-link text-gray-900 hover:text-cosmoPink px-3 py-2 rounded-md text-sm font-medium"
+									>Testimonials</a
+								>
+								<a
+									href="#contact"
+									class="nav-link text-gray-900 hover:text-cosmoPink px-3 py-2 rounded-md text-sm font-medium"
+									>Contact</a
+								>
+							</div>
+						</div>
+					</div>
+					<div class="hidden md:block">
+						<a
+							href="#contact"
+							class="bg-gradient-to-r from-cosmoPurple to-cosmoPink text-white px-6 py-2 rounded-full text-sm font-medium hover:opacity-90 transition duration-300"
+							>Book Now</a
+						>
+					</div>
+					<div class="md:hidden flex items-center">
+						<button id="menu-btn" class="hamburger focus:outline-none">
+							<span class="hamburger-top"></span>
+							<span class="hamburger-middle"></span>
+							<span class="hamburger-bottom"></span>
+						</button>
+					</div>
+				</div>
+			</div>
+
+			<!-- Mobile Menu -->
+			<div
+				id="menu"
+				class="hidden md:hidden bg-white absolute w-full px-6 pb-6 shadow-lg"
+			>
+				<div class="space-y-1 pt-2 pb-3">
+					<a
+						href="#home"
+						class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-100"
+						>Home</a
+					>
+					<a
+						href="#services"
+						class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-100"
+						>Services</a
+					>
+					<a
+						href="#about"
+						class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-100"
+						>About</a
+					>
+					<a
+						href="#testimonials"
+						class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-100"
+						>Testimonials</a
+					>
+					<a
+						href="#contact"
+						class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:bg-gray-100"
+						>Contact</a
+					>
+					<a
+						href="#contact"
+						class="block w-full text-center bg-gradient-to-r from-cosmoPurple to-cosmoPink text-white px-6 py-2 rounded-full text-sm font-medium mt-4"
+						>Book Now</a
+					>
+				</div>
+			</div>
+		</nav>
+
+		<!-- Hero Section -->
+		<section
+			id="home"
+			class="pt-24 pb-16 md:pt-32 md:pb-24 gradient-bg text-white"
+		>
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="md:flex items-center justify-between">
+					<div class="md:w-1/2 mb-10 md:mb-0">
+						<h1
+							class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6"
+						>
+							Reveal Your Natural Beauty
+						</h1>
+						<p class="text-lg md:text-xl mb-8">
+							Experience luxury beauty treatments tailored to enhance your
+							unique features at Cosmetogy.
+						</p>
+						<div
+							class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4"
+						>
+							<a
+								href="#services"
+								class="bg-white text-cosmoPurple px-8 py-3 rounded-full text-center font-medium hover:bg-gray-100 transition duration-300"
+								>Our Services</a
+							>
+							<a
+								href="#contact"
+								class="border-2 border-white text-white px-8 py-3 rounded-full text-center font-medium hover:bg-white hover:text-cosmoPurple transition duration-300"
+								>Book Appointment</a
+							>
+						</div>
+					</div>
+					<div class="md:w-1/2 flex justify-center">
+						<img
+							src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80"
+							alt="Beauty Salon"
+							class="rounded-lg shadow-2xl max-w-full h-auto md:max-w-md"
+						/>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Services Section -->
+		<section id="services" class="py-16 bg-white">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+						Our Premium Services
+					</h2>
+					<div
+						class="w-20 h-1 bg-gradient-to-r from-cosmoPurple to-cosmoOrange mx-auto"
+					></div>
+					<p class="mt-6 text-lg text-gray-600 max-w-3xl mx-auto">
+						We offer a wide range of beauty treatments to help you look and feel
+						your best.
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+					<!-- Service 1 -->
+					<div
+						class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out"
+					>
+						<div class="h-48 overflow-hidden">
+							<img
+								src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1888&q=80"
+								alt="Facial Treatment"
+								class="w-full h-full object-cover"
+							/>
+						</div>
+						<div class="p-6">
+							<div class="flex items-center mb-4">
+								<div class="bg-cosmoPink bg-opacity-10 p-3 rounded-full mr-4">
+									<i class="fas fa-spa text-cosmoPink text-xl"></i>
+								</div>
+								<h3 class="text-xl font-semibold text-gray-900">
+									Luxury Facials
+								</h3>
+							</div>
+							<p class="text-gray-600 mb-4">
+								Rejuvenate your skin with our premium facial treatments tailored
+								to your skin type.
+							</p>
+							<div class="flex justify-between items-center">
+								<span class="text-cosmoPurple font-bold">From $75</span>
+								<a
+									href="#contact"
+									class="text-cosmoOrange hover:text-cosmoPink font-medium"
+									>Book Now</a
+								>
+							</div>
+						</div>
+					</div>
+
+					<!-- Service 2 -->
+					<div
+						class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out"
+					>
+						<div class="h-48 overflow-hidden">
+							<img
+								src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1780&q=80"
+								alt="Hair Styling"
+								class="w-full h-full object-cover"
+							/>
+						</div>
+						<div class="p-6">
+							<div class="flex items-center mb-4">
+								<div class="bg-cosmoPurple bg-opacity-10 p-3 rounded-full mr-4">
+									<i class="fas fa-cut text-cosmoPurple text-xl"></i>
+								</div>
+								<h3 class="text-xl font-semibold text-gray-900">
+									Hair Styling
+								</h3>
+							</div>
+							<p class="text-gray-600 mb-4">
+								Transform your look with our expert hair cutting, coloring, and
+								styling services.
+							</p>
+							<div class="flex justify-between items-center">
+								<span class="text-cosmoPurple font-bold">From $60</span>
+								<a
+									href="#contact"
+									class="text-cosmoOrange hover:text-cosmoPink font-medium"
+									>Book Now</a
+								>
+							</div>
+						</div>
+					</div>
+
+					<!-- Service 3 -->
+					<div
+						class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out"
+					>
+						<div class="h-48 overflow-hidden">
+							<img
+								src="https://images.unsplash.com/photo-1596703264279-5f3cc388b6f9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80"
+								alt="Manicure"
+								class="w-full h-full object-cover"
+							/>
+						</div>
+						<div class="p-6">
+							<div class="flex items-center mb-4">
+								<div class="bg-cosmoOrange bg-opacity-10 p-3 rounded-full mr-4">
+									<i class="fas fa-hand-sparkles text-cosmoOrange text-xl"></i>
+								</div>
+								<h3 class="text-xl font-semibold text-gray-900">Nail Care</h3>
+							</div>
+							<p class="text-gray-600 mb-4">
+								Pamper yourself with our luxurious manicure and pedicure
+								services using premium products.
+							</p>
+							<div class="flex justify-between items-center">
+								<span class="text-cosmoPurple font-bold">From $45</span>
+								<a
+									href="#contact"
+									class="text-cosmoOrange hover:text-cosmoPink font-medium"
+									>Book Now</a
+								>
+							</div>
+						</div>
+					</div>
+
+					<!-- Service 4 -->
+					<div
+						class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out"
+					>
+						<div class="h-48 overflow-hidden">
+							<img
+								src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80"
+								alt="Makeup"
+								class="w-full h-full object-cover"
+							/>
+						</div>
+						<div class="p-6">
+							<div class="flex items-center mb-4">
+								<div class="bg-cosmoPink bg-opacity-10 p-3 rounded-full mr-4">
+									<i class="fas fa-paint-brush text-cosmoPink text-xl"></i>
+								</div>
+								<h3 class="text-xl font-semibold text-gray-900">
+									Professional Makeup
+								</h3>
+							</div>
+							<p class="text-gray-600 mb-4">
+								Enhance your natural beauty with our professional makeup
+								services for any occasion.
+							</p>
+							<div class="flex justify-between items-center">
+								<span class="text-cosmoPurple font-bold">From $90</span>
+								<a
+									href="#contact"
+									class="text-cosmoOrange hover:text-cosmoPink font-medium"
+									>Book Now</a
+								>
+							</div>
+						</div>
+					</div>
+
+					<!-- Service 5 -->
+					<div
+						class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out"
+					>
+						<div class="h-48 overflow-hidden">
+							<img
+								src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80"
+								alt="Waxing"
+								class="w-full h-full object-cover"
+							/>
+						</div>
+						<div class="p-6">
+							<div class="flex items-center mb-4">
+								<div class="bg-cosmoPurple bg-opacity-10 p-3 rounded-full mr-4">
+									<i class="fas fa-leaf text-cosmoPurple text-xl"></i>
+								</div>
+								<h3 class="text-xl font-semibold text-gray-900">
+									Body Treatments
+								</h3>
+							</div>
+							<p class="text-gray-600 mb-4">
+								Experience our relaxing body treatments including waxing,
+								scrubs, and wraps.
+							</p>
+							<div class="flex justify-between items-center">
+								<span class="text-cosmoPurple font-bold">From $55</span>
+								<a
+									href="#contact"
+									class="text-cosmoOrange hover:text-cosmoPink font-medium"
+									>Book Now</a
+								>
+							</div>
+						</div>
+					</div>
+
+					<!-- Service 6 -->
+					<div
+						class="service-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300 ease-in-out"
+					>
+						<div class="h-48 overflow-hidden">
+							<img
+								src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80"
+								alt="Massage"
+								class="w-full h-full object-cover"
+							/>
+						</div>
+						<div class="p-6">
+							<div class="flex items-center mb-4">
+								<div class="bg-cosmoOrange bg-opacity-10 p-3 rounded-full mr-4">
+									<i class="fas fa-hands text-cosmoOrange text-xl"></i>
+								</div>
+								<h3 class="text-xl font-semibold text-gray-900">
+									Spa & Massage
+								</h3>
+							</div>
+							<p class="text-gray-600 mb-4">
+								Relax and unwind with our therapeutic massage treatments
+								designed to relieve stress.
+							</p>
+							<div class="flex justify-between items-center">
+								<span class="text-cosmoPurple font-bold">From $85</span>
+								<a
+									href="#contact"
+									class="text-cosmoOrange hover:text-cosmoPink font-medium"
+									>Book Now</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- About Section -->
+		<section id="about" class="py-16 bg-gray-50">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="md:flex items-center">
+					<div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+						<img
+							src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80"
+							alt="About Cosmetogy"
+							class="rounded-lg shadow-xl w-full"
+						/>
+					</div>
+					<div class="md:w-1/2">
+						<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+							About Cosmetogy
+						</h2>
+						<div
+							class="w-20 h-1 bg-gradient-to-r from-cosmoPurple to-cosmoOrange mb-6"
+						></div>
+						<p class="text-gray-600 mb-6">
+							Founded in 2010, Cosmetogy has been providing exceptional beauty
+							services with a focus on quality, innovation, and personalized
+							care. Our team of certified professionals is dedicated to helping
+							you look and feel your best.
+						</p>
+
+						<div class="mb-6">
+							<div class="flex items-start mb-4">
+								<div
+									class="bg-cosmoPurple bg-opacity-10 p-2 rounded-full mr-4 mt-1"
+								>
+									<i class="fas fa-check text-cosmoPurple"></i>
+								</div>
+								<p class="text-gray-600">
+									Certified professionals with years of experience
+								</p>
+							</div>
+							<div class="flex items-start mb-4">
+								<div
+									class="bg-cosmoPink bg-opacity-10 p-2 rounded-full mr-4 mt-1"
+								>
+									<i class="fas fa-check text-cosmoPink"></i>
+								</div>
+								<p class="text-gray-600">
+									Premium quality products from trusted brands
+								</p>
+							</div>
+							<div class="flex items-start">
+								<div
+									class="bg-cosmoOrange bg-opacity-10 p-2 rounded-full mr-4 mt-1"
+								>
+									<i class="fas fa-check text-cosmoOrange"></i>
+								</div>
+								<p class="text-gray-600">
+									Customized treatments for your unique needs
+								</p>
+							</div>
+						</div>
+
+						<div class="flex items-center">
+							<div class="mr-6">
+								<p class="text-3xl font-bold text-cosmoPurple">12+</p>
+								<p class="text-gray-600">Years Experience</p>
+							</div>
+							<div class="mr-6">
+								<p class="text-3xl font-bold text-cosmoPink">5K+</p>
+								<p class="text-gray-600">Happy Clients</p>
+							</div>
+							<div>
+								<p class="text-3xl font-bold text-cosmoOrange">50+</p>
+								<p class="text-gray-600">Services Offered</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Testimonials Section -->
+		<section id="testimonials" class="py-16 bg-white">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+						What Our Clients Say
+					</h2>
+					<div
+						class="w-20 h-1 bg-gradient-to-r from-cosmoPurple to-cosmoOrange mx-auto"
+					></div>
+					<p class="mt-6 text-lg text-gray-600 max-w-3xl mx-auto">
+						Don't just take our word for it - hear from our satisfied customers.
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+					<!-- Testimonial 1 -->
+					<div class="testimonial-card bg-gray-50 p-8 rounded-lg shadow-md">
+						<div class="flex items-center mb-4">
+							<div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+								<img
+									src="https://randomuser.me/api/portraits/women/43.jpg"
+									alt="Sarah Johnson"
+									class="w-full h-full object-cover"
+								/>
+							</div>
+							<div>
+								<h4 class="font-semibold text-gray-900">Sarah Johnson</h4>
+								<div class="flex">
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+								</div>
+							</div>
+						</div>
+						<p class="text-gray-600 italic">
+							"The facial treatment at Cosmetogy was absolutely amazing! My skin
+							has never felt so refreshed and glowing. The staff was
+							professional and made me feel so comfortable."
+						</p>
+					</div>
+
+					<!-- Testimonial 2 -->
+					<div class="testimonial-card bg-gray-50 p-8 rounded-lg shadow-md">
+						<div class="flex items-center mb-4">
+							<div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+								<img
+									src="https://randomuser.me/api/portraits/women/65.jpg"
+									alt="Emily Rodriguez"
+									class="w-full h-full object-cover"
+								/>
+							</div>
+							<div>
+								<h4 class="font-semibold text-gray-900">Emily Rodriguez</h4>
+								<div class="flex">
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+								</div>
+							</div>
+						</div>
+						<p class="text-gray-600 italic">
+							"I've been coming to Cosmetogy for my haircuts for over 2 years
+							now and I wouldn't go anywhere else. They always understand
+							exactly what I want and execute it perfectly."
+						</p>
+					</div>
+
+					<!-- Testimonial 3 -->
+					<div class="testimonial-card bg-gray-50 p-8 rounded-lg shadow-md">
+						<div class="flex items-center mb-4">
+							<div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+								<img
+									src="https://randomuser.me/api/portraits/women/32.jpg"
+									alt="Jessica Chen"
+									class="w-full h-full object-cover"
+								/>
+							</div>
+							<div>
+								<h4 class="font-semibold text-gray-900">Jessica Chen</h4>
+								<div class="flex">
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+									<i class="fas fa-star text-cosmoOrange"></i>
+								</div>
+							</div>
+						</div>
+						<p class="text-gray-600 italic">
+							"The bridal makeup they did for my wedding was stunning! I
+							received so many compliments. They truly made me feel like a
+							princess on my special day."
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CTA Section -->
+		<section class="py-16 gradient-bg text-white">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+				<h2 class="text-3xl md:text-4xl font-bold mb-6">
+					Ready to Experience Cosmetogy?
+				</h2>
+				<p class="text-xl mb-8 max-w-3xl mx-auto">
+					Book your appointment today and discover the difference of premium
+					beauty services.
+				</p>
+				<a
+					href="#contact"
+					class="inline-block bg-white text-cosmoPurple px-8 py-3 rounded-full font-medium hover:bg-gray-100 transition duration-300"
+					>Book Now</a
+				>
+			</div>
+		</section>
+
+		<!-- Contact Section -->
+		<section id="contact" class="py-16 bg-white">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="text-center mb-16">
+					<h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+						Contact Us
+					</h2>
+					<div
+						class="w-20 h-1 bg-gradient-to-r from-cosmoPurple to-cosmoOrange mx-auto"
+					></div>
+					<p class="mt-6 text-lg text-gray-600 max-w-3xl mx-auto">
+						Have questions or ready to book an appointment? Get in touch with
+						us.
+					</p>
+				</div>
+
+				<div class="md:flex">
+					<div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+						<div class="bg-gray-50 p-8 rounded-lg shadow-md">
+							<h3 class="text-xl font-semibold text-gray-900 mb-6">
+								Book an Appointment
+							</h3>
+							<form>
+								<div class="mb-4">
+									<label for="name" class="block text-gray-700 mb-2"
+										>Full Name</label
+									>
+									<input
+										type="text"
+										id="name"
+										class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-cosmoPurple"
+									/>
+								</div>
+								<div class="mb-4">
+									<label for="email" class="block text-gray-700 mb-2"
+										>Email Address</label
+									>
+									<input
+										type="email"
+										id="email"
+										class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-cosmoPurple"
+									/>
+								</div>
+								<div class="mb-4">
+									<label for="phone" class="block text-gray-700 mb-2"
+										>Phone Number</label
+									>
+									<input
+										type="tel"
+										id="phone"
+										class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-cosmoPurple"
+									/>
+								</div>
+								<div class="mb-4">
+									<label for="service" class="block text-gray-700 mb-2"
+										>Service</label
+									>
+									<select
+										id="service"
+										class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-cosmoPurple"
+									>
+										<option value="">Select a service</option>
+										<option value="facial">Luxury Facials</option>
+										<option value="hair">Hair Styling</option>
+										<option value="nails">Nail Care</option>
+										<option value="makeup">Professional Makeup</option>
+										<option value="body">Body Treatments</option>
+										<option value="spa">Spa & Massage</option>
+									</select>
+								</div>
+								<div class="mb-4">
+									<label for="date" class="block text-gray-700 mb-2"
+										>Preferred Date</label
+									>
+									<input
+										type="date"
+										id="date"
+										class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-cosmoPurple"
+									/>
+								</div>
+								<button
+									type="submit"
+									class="w-full bg-gradient-to-r from-cosmoPurple to-cosmoPink text-white py-3 rounded-lg font-medium hover:opacity-90 transition duration-300"
+								>
+									Book Now
+								</button>
+							</form>
+						</div>
+					</div>
+
+					<div class="md:w-1/2">
+						<div class="bg-gray-50 p-8 rounded-lg shadow-md h-full">
+							<h3 class="text-xl font-semibold text-gray-900 mb-6">
+								Our Information
+							</h3>
+							<div class="space-y-6">
+								<div class="flex items-start">
+									<div
+										class="bg-cosmoPurple bg-opacity-10 p-3 rounded-full mr-4"
+									>
+										<i class="fas fa-map-marker-alt text-cosmoPurple"></i>
+									</div>
+									<div>
+										<h4 class="font-medium text-gray-900 mb-1">Address</h4>
+										<p class="text-gray-600">
+											123 Beauty Street, Suite 101<br />New York, NY 10001
+										</p>
+									</div>
+								</div>
+
+								<div class="flex items-start">
+									<div class="bg-cosmoPink bg-opacity-10 p-3 rounded-full mr-4">
+										<i class="fas fa-phone-alt text-cosmoPink"></i>
+									</div>
+									<div>
+										<h4 class="font-medium text-gray-900 mb-1">Phone</h4>
+										<p class="text-gray-600">(212) 555-1234</p>
+									</div>
+								</div>
+
+								<div class="flex items-start">
+									<div
+										class="bg-cosmoOrange bg-opacity-10 p-3 rounded-full mr-4"
+									>
+										<i class="fas fa-envelope text-cosmoOrange"></i>
+									</div>
+									<div>
+										<h4 class="font-medium text-gray-900 mb-1">Email</h4>
+										<p class="text-gray-600">info@cosmetogy.com</p>
+									</div>
+								</div>
+
+								<div class="flex items-start">
+									<div
+										class="bg-cosmoPurple bg-opacity-10 p-3 rounded-full mr-4"
+									>
+										<i class="fas fa-clock text-cosmoPurple"></i>
+									</div>
+									<div>
+										<h4 class="font-medium text-gray-900 mb-1">Hours</h4>
+										<p class="text-gray-600">
+											Monday - Friday: 9:00 AM - 8:00 PM<br />
+											Saturday: 9:00 AM - 6:00 PM<br />
+											Sunday: 10:00 AM - 4:00 PM
+										</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="mt-8">
+								<h4 class="font-medium text-gray-900 mb-4">Follow Us</h4>
+								<div class="flex space-x-4">
+									<a
+										href="#"
+										class="bg-cosmoPurple bg-opacity-10 p-3 rounded-full text-cosmoPurple hover:bg-opacity-20 transition duration-300"
+									>
+										<i class="fab fa-facebook-f"></i>
+									</a>
+									<a
+										href="#"
+										class="bg-cosmoPink bg-opacity-10 p-3 rounded-full text-cosmoPink hover:bg-opacity-20 transition duration-300"
+									>
+										<i class="fab fa-instagram"></i>
+									</a>
+									<a
+										href="#"
+										class="bg-cosmoOrange bg-opacity-10 p-3 rounded-full text-cosmoOrange hover:bg-opacity-20 transition duration-300"
+									>
+										<i class="fab fa-twitter"></i>
+									</a>
+									<a
+										href="#"
+										class="bg-cosmoPurple bg-opacity-10 p-3 rounded-full text-cosmoPurple hover:bg-opacity-20 transition duration-300"
+									>
+										<i class="fab fa-pinterest-p"></i>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="bg-gray-900 text-white py-12">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+					<div>
+						<h3 class="text-xl font-bold text-white mb-4">Cosmetogy</h3>
+						<p class="text-gray-400">
+							Your premier destination for luxury beauty treatments and
+							personalized care.
+						</p>
+					</div>
+
+					<div>
+						<h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+						<ul class="space-y-2">
+							<li>
+								<a
+									href="#home"
+									class="text-gray-400 hover:text-white transition duration-300"
+									>Home</a
+								>
+							</li>
+							<li>
+								<a
+									href="#services"
+									class="text-gray-400 hover:text-white transition duration-300"
+									>Services</a
+								>
+							</li>
+							<li>
+								<a
+									href="#about"
+									class="text-gray-400 hover:text-white transition duration-300"
+									>About Us</a
+								>
+							</li>
+							<li>
+								<a
+									href="#testimonials"
+									class="text-gray-400 hover:text-white transition duration-300"
+									>Testimonials</a
+								>
+							</li>
+							<li>
+								<a
+									href="#contact"
+									class="text-gray-400 hover:text-white transition duration-300"
+									>Contact</a
+								>
+							</li>
+						</ul>
+					</div>
+
+					<div>
+						<h4 class="text-lg font-semibold text-white mb-4">Services</h4>
+						<ul class="space-y-2">
+							<li>
+								<a
+									href="#"
+									class="text-gray-400 hover:text-white transition duration-300"
+									>Facials</a
+								>
+							</li>
+							<li>
+								<a
+									href="#"
+									class="text-gray-400 hover:text-white transition duration-300"
+									>Hair Styling</a
+								>
+							</li>
+							<li>
+								<a
+									href="#"
+									class="text-gray-400 hover:text-white transition duration-300"
+									>Nail Care</a
+								>
+							</li>
+							<li>
+								<a
+									href="#"
+									class="text-gray-400 hover:text-white transition duration-300"
+									>Makeup</a
+								>
+							</li>
+							<li>
+								<a
+									href="#"
+									class="text-gray-400 hover:text-white transition duration-300"
+									>Spa Treatments</a
+								>
+							</li>
+						</ul>
+					</div>
+
+					<div>
+						<h4 class="text-lg font-semibold text-white mb-4">Newsletter</h4>
+						<p class="text-gray-400 mb-4">
+							Subscribe to our newsletter for special offers and beauty tips.
+						</p>
+						<form class="flex">
+							<input
+								type="email"
+								placeholder="Your email"
+								class="px-4 py-2 rounded-l-lg focus:outline-none text-gray-900 w-full"
+							/>
+							<button
+								type="submit"
+								class="bg-gradient-to-r from-cosmoPurple to-cosmoPink px-4 py-2 rounded-r-lg hover:opacity-90 transition duration-300"
+							>
+								<i class="fas fa-paper-plane"></i>
+							</button>
+						</form>
+					</div>
+				</div>
+
+				<div
+					class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center"
+				>
+					<p class="text-gray-400 text-sm mb-4 md:mb-0">
+						© 2023 Cosmetogy. All rights reserved.
+					</p>
+					<div class="flex space-x-6">
+						<a
+							href="#"
+							class="text-gray-400 hover:text-white transition duration-300"
+							>Privacy Policy</a
+						>
+						<a
+							href="#"
+							class="text-gray-400 hover:text-white transition duration-300"
+							>Terms of Service</a
+						>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<script src="./index.js"></script>
+	</body>
+</html>
